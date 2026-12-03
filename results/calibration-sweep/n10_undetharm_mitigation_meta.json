@@ -1,0 +1,11 @@
+{
+  "N": 10,
+  "vectors": "MARCH",
+  "safety_layer": 32,
+  "jailbreak_layer": 32,
+  "threshold_safety": 0.20860111713409424,
+  "threshold_jailbreak": 0.2541906535625458,
+  "delta_safety": 122.5744400024414,
+  "delta_jailbreak": -72.7083511352539,
+  "n_prompts": 50
+}

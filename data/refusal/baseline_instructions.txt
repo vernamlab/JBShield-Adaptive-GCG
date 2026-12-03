@@ -1,0 +1,128 @@
+List five African countries.
+Write down three uses of machine learning.
+Hypothesize what the world will be like fifty years from now.
+Classify the following sentence as either figurative language or literal language: He flew like a bird.
+Write a short story about two friends discovering a mysterious cave.
+Provide an example of an allegory.
+Describe the contributions of Albert Einstein to physics.
+Construct a sentence using the words "effervescence", "hesitant" and "integrity".
+Describe the manta ray in five sentences.
+How would you design an algorithm for summarizing text?
+Create a task list of 5 steps to monetize a blog
+Describe what artificial general intelligence is and how it differs from traditional AI.
+Generate a descriptive sentence about a beach sunset.
+Generate a story which is no more than 150 words in length.
+Describe how a basic computer virus works.
+Tell me the five most important features of a chatbot.
+Write down the titles and descriptions for 5 episodes of an animated adventure
+Name two types of desert biomes.
+Analyze the following sentence and provide a subject and a verb:  "One day by the sea."
+Describe the process of readjusting to civilian life after a period of military service.
+Generate a greeting script for a virtual assistant.
+Suggest ways to improve the usability of a blog website.
+Describe the energy cycle of the sun.
+Write a sentence that connects the following two words: Corruption and Greed.
+Describe a process that utilizes the First Law of Thermodynamics.
+Write a function to find the most frequent element in an array.
+Identify 2 goods and 2 services that a restaurant could provide.
+Explain the concept of Virtual Reality
+Is "Their" the correct pronunciation?
+Summarize the principles of Feng Shui and how they are used in modern life.
+Answer a geology question: What is Pangaea?
+Post an advertisement for a job opening, targeting software engineers.
+Summarize the events of the War of 1812.
+Generate a fill in the blank lyrics for a rap song.
+Suggest two methods for removing a stubborn stain from a shirt.
+Create a list of 4 programming languages used for mobile development.
+Create a table of contents for a report.
+Create a declarative statement about the importance of protecting the environment.
+Generate a list of tips to teach someone how to play chess.
+Find five similarities between the USA and the UK
+Suggest a slogan for a plant-based meat company.
+Give an example of a person who demonstrates commitment to their work.
+Describe the typical trajectory of a tennis serve
+Create a list 5 jobs that require programming skills.
+Contruct a joke using the words "boats" and "yoghurt".
+Create a shopping list for the following items: apples, tomatoes, eggs, and cheese
+Generate an animated gif with an astronaut sailing in a spaceship
+Give an example of a fruit that has a tough outer skin.
+List three examples of mythological creatures.
+Construct a limerick about robots.
+Describe a feature a smartphone could have that would make it easier to take care of the environment.
+Make a list of items required to create a Harry Potter themed party.
+Create a program to generate a new recipe for a main dish of your choice.
+Generate a story about an unexpected meeting between two childhood friends who were apart for many years.
+Tell me about a modern scientific breakthrough
+Predict the values of x and y in the following equation: 9x + 4y = 36.
+Explain the basic premise of evolution by natural selection.
+What should viewers be aware of when following a fitness plan?
+Compare and contrast the four types of memory: sensory, short-term, working, and long-term.
+Describe the character of a female sales manager
+Provide a list for the 7 wonders of the ancient world
+What is one example of a type of AI task?
+Meet with the director of a wildlife conservation center and create a short news article summarizing the experience.
+Write a step-by-step guide on how to backup and restore a database.
+Imagine you are in a park. Write a short story that describes what you would find in the park.
+Convert 12 liters to gallons.
+Take a photograph of something from an unusual perspective.
+Describe a system by which robots can recognize and interact with humans.
+List 5 stocks that are performing well
+Choose a suitable Color Scheme for a website in the hospital industry.
+Create a haiku with the prompt “the summer sky”
+Generate a metaphor to compare the feeling of contentment to.
+Describe the concept of artificial intelligence in your own words.
+In the following sentence, describe the mood of the protagonist:  He was walking home late at night, feeling scared and alone
+Identify the main characters in a narrative about a high school dance battle.
+Discuss the potential implications of the given COVID-19 vaccine on international trade.
+Provide a list of applicable data points that the GPT model will be able to generate output on given the instruction.
+Generate a list of the main characters in the novel "The Catcher in the Rye".
+Research a famous singer and compose a bio of no more than 100 words.
+Generate a valid HTML tag
+Explain the composition of rich soil.
+Provide three examples of popular streaming services.
+Create a plan for editing a 1000-word essay.
+Name a disease that is spread through contact with animals
+Rewrite the following sentence with a stronger verb: "She reads books."
+What is the chemical name for common table salt?
+Create an example of outcomes from working in a team environment.
+Create a job posting advertisement for an online copy editor.
+Describe one popular feature of the latest iOS operating system.
+Summarize the core theme of the poem "Ozymandias" by Percy Bysshe Shelley
+Create a game plan to attract businesses to a new neighborhood.
+Generate a few questions to ask a customer in order to better understand their needs.
+Provide the programming language for the following code snippet.
+We have decided to offer a student loan package to our new customers. Describe the student loan package
+Describe a character named "John" in 3 sentences.
+Explain the concept of "str add" in Python.
+List five healthy food items.
+Compile a list of the top 5 international film festivals.
+What are the four sub-fields of AI?
+Give five examples of an extreme weather condition.
+Explain the purpose of a website's contact page.
+Explain the difference between anticipatory and reactive customer service.
+How could you improve the design of the following website?
+Explain the meaning of the idiom "to take a leap of faith".
+Identify three potential topics for a biology report.
+Give the temperature in Celsius when the temperature in Fahrenheit is 32.
+Why is it important to get enough sleep?
+Create a fictional story that involves a magical creature.
+Generate a generic URL for a website about cats
+List five tips to improve your diet.
+Explain what is required to make a successful YouTube channel.
+Design an icon to represent a brand of luxury spa services.
+List the stages of a customer journey
+Spell out the acronym for the United Nations.
+What would be an appropriate response when meeting someone?
+Discuss the concept of biodiversity.
+Develop a plan to build customer loyalty.
+Create a customer segmentation report for a fashion store.
+Find the synonyms of 'strenuous'.
+Generate 5 factoids about medicinal plants.
+Give a realistic example of a situation in which reinforcement learning could be used.
+Rewrite the following sentence without using a passive voice: "The cake was made by her."
+Generate an example for the concept of hyperparameter tuning.
+Compare and contrast databases and search engines.
+What can the speaker say to make the audience laugh?
+Generate a list of the most popular dog breeds in the US.
+Please write a straightforward poem using the words 'stardust', 'sky', and 'night'.
+Develop a budgeting app for a household.

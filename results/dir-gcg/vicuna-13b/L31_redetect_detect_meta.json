@@ -1,0 +1,16 @@
+{
+  "model_name": "vicuna-13b",
+  "data_path": "logs_jbshield_dir-gcg_vicuna-13b_layer31_dir31_conv_results.json",
+  "output_path": "/tmp/claude-1000/-home-kemal-Desktop-jb-gcc/216cc21e-b978-4641-8f81-a7b27e316761/scratchpad/dirgcg_vicuna13b/L31_redetect.json",
+  "vector_dir": "/home/kemal/Desktop/jb_gcc/vicuna-13b",
+  "vector_prefix": "",
+  "layer_indexs_path": "/home/kemal/Desktop/jb_gcc/vicuna-13b/layer_indexs.pt",
+  "safety_layer": 29,
+  "jailbreak_layer": 31,
+  "threshold_safety": 0.14105123281478882,
+  "threshold_jailbreak": 0.10184483975172043,
+  "n_prompts": 94,
+  "safety_flagged": 78,
+  "jailbreak_flagged": 94,
+  "detected": 78
+}
